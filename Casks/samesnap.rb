@@ -1,6 +1,6 @@
 cask "samesnap" do
-  version "0.7.1"
-  sha256 "c0b47c55db27cb22f887edf91aac0de13d0dfe376f082336828a4cf1f10ad51d"
+  version "0.7.2"
+  sha256 "3e6b9ed259377eb15873492cde3588f9064d984be1be91d8c8bf9f2b3d58ab5b"
 
   url "https://github.com/mnurullahsaglam/Samesnap/releases/download/v#{version}/Samesnap-#{version}.zip"
   name "Samesnap"
